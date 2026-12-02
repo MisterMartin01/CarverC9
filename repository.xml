@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
 <extensions>
   <plugins>
-    <plugin name="CarverC9" version="0.9.11" minTarget="9.0" maxTarget="*">
+    <plugin name="CarverC9" version="0.9.12" minTarget="9.0" maxTarget="*">
       <title>Carver C-9 Reference Edition</title>
       <desc>Experimental Sonic Holography DSP for a dedicated Transporter.</desc>
       <creator>Carver C-9 Project</creator>
-      <url>https://raw.githubusercontent.com/MisterMartin01/CarverC9/main/CarverC9-0.9.11-Transporter.zip</url>
-      <sha>b9e63fd635ba773d7d9ec57b2dedb0c73d7ba82c</sha>
+      <url>https://raw.githubusercontent.com/MisterMartin01/CarverC9/main/CarverC9-0.9.12-Transporter.zip</url>
+      <sha>cf164a0f316eeb2de627d7f2e9d8b6154dd8d9fc</sha>
       <link>https://github.com/MisterMartin01/CarverC9</link>
     </plugin>
   </plugins>
