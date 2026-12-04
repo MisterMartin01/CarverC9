@@ -1,13 +1,1 @@
-<?xml version='1.0' encoding='utf-8'?>
-<extensions>
-  <plugins>
-    <plugin name="CarverC9" version="1.0.2" minTarget="9.0" maxTarget="*">
-      <title>Carver Sonic Holography Studio 1.0 RC3</title>
-      <desc>Unofficial experimental release candidate for a dedicated Transporter.</desc>
-      <creator>Carver C-9 Project</creator>
-      <url>https://raw.githubusercontent.com/MisterMartin01/CarverC9/main/CarverC9-1.0.2-RC3-Transporter.zip</url>
-      <sha>8446a8756951ea73d8184d6dd44dd99bc42bb4f6</sha>
-      <link>https://github.com/MisterMartin01/CarverC9</link>
-    </plugin>
-  </plugins>
-</extensions>
+<?xml version="1.0"?><extensions><plugins><plugin name="CarverC9" version="1.0.3" minTarget="9.0" maxTarget="*"><title>Carver Sonic Holography Studio Heritage</title><desc>Unofficial experimental Transporter plugin</desc><creator>Carver C-9 Project</creator><url>https://raw.githubusercontent.com/MisterMartin01/CarverC9/main/CarverC9-1.0.3-Heritage-Transporter.zip</url><sha>cef58b5fd36368fac68432bccf2ce5d1f1127ae8</sha><link>https://github.com/MisterMartin01/CarverC9</link></plugin></plugins></extensions>
